@@ -2,6 +2,22 @@ body {
   background-size: 40px 40px;
   background-color: #ADEBB3; 
   background-image:
-    linear-gradient(to right, white 1px, transparent 1px),
-    linear-gradient(to bottom, white 1px, transparent 1px);
+    linear-gradient(to right, white 0.5px, transparent 0.5px),
+    linear-gradient(to bottom, white 0.5px, transparent 0.5px);
+}
+
+.container {
+  display:flex; 
+}
+
+.container div {
+  margin: 10px; 
+  padding: 10px;
+  height:150px;
+
+}
+
+.container img{
+  width:auto; 
+  height:100%;
 }
