@@ -1,3 +1,5 @@
+
+// Icon
 const images = ["images/me_pfp.png", "images/hachiware_pfp.png", "images/kuchipachi_pfp.png"];
 let current = 0;
 
@@ -8,3 +10,5 @@ function changeIcon() {
   current = (current + 1) % images.length;
   document.getElementById("icon").src = images[current];
 }
+
+// Header images 
