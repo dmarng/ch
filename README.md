@@ -1,2 +1,2 @@
-# sequoia.github.io
+# ch
 我的网站！
