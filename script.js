@@ -1,6 +1,6 @@
 
 // Icon
-const images = ["images/me_pfp.png", "images/hachiware_pfp.png", "images/kuchipachi_pfp.png"];
+const images = ["images/me_pfp.PNG", "images/hachiware_pfp.PNG", "images/kuchipachi_pfp.PNG"];
 let current = 0;
 
 // Preload so there's no flicker on the first swap
