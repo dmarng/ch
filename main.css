@@ -4,38 +4,102 @@ body {
   background-image:
     linear-gradient(to right, #C0C0C0 0.5px, transparent 0.5px),
     linear-gradient(to bottom, #C0C0C0 0.5px, transparent 0.5px);
+  display: flex;
+  flex-direction: column;
 }
 
-.container {
-  display:flex; 
+
+/* Header */
+.header {
+  display: flex;
+  /* background-color: blue;  */
+  margin:.5vh;
 
 }
 
-.container div {
+.header div {
   display:flex;
   justify-content: center; 
   align-items: center;
-  margin: 15px; 
-  padding: 10px;
-  height:150px;
+  height: 20vh;
+  padding: 5vh;
+  margin:3vh;
   /* background-color: aqua; */
 
 }
 
-.container img{
-  width:auto; 
-  height:100%;
+/* #icon_div{
+  padding:0vh;
+
+} */
+
+.header img{
+  height:auto; 
+  width: 100%;
 }
 
-.container input[type="image"]{
-  width:100%; 
+.header input[type="image"]{
   height:auto;
+  max-width:100%;
 }
 
-.container input[type="image"]:hover{
+.header input[type="image"]:hover{
   rotate:30deg;
 }
 
 #white_rabbit:hover{
   rotate:-30deg;
+}
+
+/* Intro */
+.intro{
+  display:flex; 
+  /* background-color: blue;  */
+  justify-content:flex-start;
+  margin:.5vh;
+  height:50vh;
+}
+
+.intro div {
+  /* background-color: aqua; */
+  margin:3vh;
+  padding:1.5vw;
+  border-radius:20px;
+  border: 2px solid black;
+    font-size:1.5vw;
+
+}
+
+.intro h2{
+  font-family: "ZCOOL KuaiLe", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align:center;
+
+
+
+}
+
+.intro p{
+  font-family: "Noto Sans SC", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 450;
+  font-style: normal;
+    /* font-family: "ZCOOL KuaiLe", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align:center; */
+
+}
+
+#notes {
+  width:10vw;
+  background-color: #d9bda5;
+
+}
+
+#intro_text{
+  flex:1; 
+  background-color:rgba(255, 255, 255, 0.6);
+  /*  */
 }

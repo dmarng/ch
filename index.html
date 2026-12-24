@@ -1,30 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh">
 <head>
     <link rel="stylesheet" href="main.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>我的网站！</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+
+
 </head>
 <body>
-    <div class="container">
-        <div>
-            <img id="icon" src="images/me_pfp.PNG" onmouseover="changeIcon()"/>
+    <!--Header-->
+        <div class="header">
+            <div id = "icon_div">
+                <img id="icon" src="images/me_pfp.PNG" onmouseover="changeIcon()"/>
+            </div>
+
+            <!--Header images-->
+            <div>
+                <input id="pencil" type="image" src="images/pencil.png"/>
+            </div>
+
+            <div>
+            <input id="white_rabbit" type="image" src="images/white_rabbit.png"/>
+            </div>
+
+            <div>
+                <input id="potato" type="image" src="images/potato_corner.png"/>
+            </div>
         </div>
 
-        <!--Header images-->
-        <div>
-            <input id="pencil" type="image" src="images/pencil.png"/>
+        <!--Intro Text-->
+        <div class="intro">
+            <div id="notes">
+                <h2>讨论</h2>
+                <p>hello</p>
+            </div>
+            <div id="intro_text">
+                <h2>自己介绍</h2>
+                <p>欢迎大家好！我叫甘颖欣 :-) 我是在美国上大学了。
+                    今年我开始学习中文了。
+                    我做了这个网站来提高中文水平。
+                    在爱好上，我喜欢画画、看动画、骑自行车、看书和跟朋友聊天。
+                    希望你帮我联系说中文！
+                    
+
+                </p>
+            </div>
         </div>
 
-        <div>
-           <input id="white_rabbit" type="image" src="images/white_rabbit.png"/>
+        <!--Footer-->
+        <div class="footer">
+
         </div>
 
-        <div>
-            <input id="potato" type="image" src="images/potato_corner.png"/>
-        </div>
-    </div>
+
+
+
+
+
     <script src="script.js"></script> 
 </body>
 </html>
